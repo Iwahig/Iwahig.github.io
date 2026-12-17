@@ -45,7 +45,7 @@ const tongueMaterial = new THREE.MeshBasicMaterial({
     color: 0xff0000
 })
 
-const n = 10;
+const n = 13;
 const v = 2.0;
 const T = 2.0*Math.PI/v;
 let t = 0.0;
